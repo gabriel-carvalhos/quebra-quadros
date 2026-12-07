@@ -257,6 +257,534 @@
           "explicacao": ""
         }
       ]
+    },
+    {
+      "tipo": "tirinha",
+      "id": "mafalda-consumismo",
+      "titulo": "Mafalda – Consumismo e influência da televisão",
+      "credito": "QUINO. Mafalda.",
+      "quadros": [
+        {
+          "imagem": "dia-1/mafalda-consumismo-1.jpg",
+          "texto": "Quadro 1"
+        },
+        {
+          "imagem": "dia-1/mafalda-consumismo-2.jpg",
+          "texto": "Quadro 2"
+        },
+        {
+          "imagem": "dia-1/mafalda-consumismo-3.jpg",
+          "texto": "Quadro 3"
+        }
+      ],
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso é utilizado na tirinha para questionar a influência da televisão sobre as pessoas?",
+          "opcoes": [
+            "Ironia",
+            "Comparação",
+            "Onomatopeia",
+            "Personificação"
+          ],
+          "correta": "Ironia",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "Qual crítica Mafalda pretende transmitir com sua fala?",
+          "opcoes": [
+            "A televisão é um meio de comunicação que não possui utilidade.",
+            "As pessoas podem ser influenciadas pela publicidade e pelo conteúdo que consomem.",
+            "Todas as pessoas devem assistir televisão diariamente.",
+            "A televisão é responsável por todos os problemas da sociedade."
+          ],
+          "correta": "As pessoas podem ser influenciadas pela publicidade e pelo conteúdo que consomem.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "tirinha",
+      "id": "mafalda-desigualdade",
+      "titulo": "Mafalda – Desigualdade social",
+      "credito": "QUINO. Mafalda.",
+      "quadros": [
+        {
+          "imagem": "dia-1/mafalda-desigualdade-1.jpg",
+          "texto": "Quadro 1"
+        },
+        {
+          "imagem": "dia-1/mafalda-desigualdade-2.jpg",
+          "texto": "Quadro 2"
+        },
+        {
+          "imagem": "dia-1/mafalda-desigualdade-3.jpg",
+          "texto": "Quadro 3"
+        }
+      ],
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso contribui para o humor e a crítica presentes na tirinha?",
+          "opcoes": [
+            "Ironia",
+            "Hipérbole",
+            "Onomatopeia",
+            "Comparação"
+          ],
+          "correta": "Ironia",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "O que a tirinha procura mostrar sobre a desigualdade social?",
+          "opcoes": [
+            "Que a pobreza é um problema que não pode ser resolvido.",
+            "Que todas as pessoas possuem as mesmas oportunidades.",
+            "Que muitas vezes as pessoas reconhecem os problemas sociais, mas não demonstram disposição para solucioná-los.",
+            "Que a desigualdade social existe apenas em países pobres."
+          ],
+          "correta": "Que muitas vezes as pessoas reconhecem os problemas sociais, mas não demonstram disposição para solucioná-los.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "tirinha",
+      "id": "mafalda-televisao-e-cultura",
+      "titulo": "Mafalda – Televisão e cultura",
+      "credito": "QUINO. Mafalda.",
+      "quadros": [
+        {
+          "imagem": "dia-1/mafalda-televisao-e-cultura-1.jpg",
+          "texto": "Quadro 1"
+        },
+        {
+          "imagem": "dia-1/mafalda-televisao-e-cultura-2.jpg",
+          "texto": "Quadro 2"
+        },
+        {
+          "imagem": "dia-1/mafalda-televisao-e-cultura-3.jpg",
+          "texto": "Quadro 3"
+        }
+      ],
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso de linguagem provoca o humor na tirinha?",
+          "opcoes": [
+            "Interpretação literal de uma expressão que possui sentido figurado.",
+            "Exagero de uma situação",
+            "Comparação entre personagens",
+            "Repetição de sons"
+          ],
+          "correta": "Interpretação literal de uma expressão que possui sentido figurado.",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "Por que a resposta de Mafalda é engraçada?",
+          "opcoes": [
+            "Porque ela não conhece o funcionamento da televisão.",
+            "Porque ela interpreta uma expressão figurada como se tivesse um significado literal.",
+            "Porque ela não gosta de assistir televisão.",
+            "Porque ela utiliza uma palavra inventada."
+          ],
+          "correta": "Porque ela interpreta uma expressão figurada como se tivesse um significado literal.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "tirinha",
+      "id": "armandinho-meio-ambiente",
+      "titulo": "Armandinho – Preservação do meio ambiente",
+      "credito": "BECK, Alexandre. Armandinho.",
+      "quadros": [
+        {
+          "imagem": "dia-1/armandinho-meio-ambiente-1.jpg",
+          "texto": "Quadro 1"
+        },
+        {
+          "imagem": "dia-1/armandinho-meio-ambiente-2.jpg",
+          "texto": "Quadro 2"
+        },
+        {
+          "imagem": "dia-1/armandinho-meio-ambiente-3.jpg",
+          "texto": "Quadro 3"
+        }
+      ],
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso é utilizado na resposta de Armandinho para transmitir sua mensagem?",
+          "opcoes": [
+            "Ironia",
+            "Hipérbole",
+            "Onomatopeia",
+            "Comparação"
+          ],
+          "correta": "Ironia",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "O que Armandinho quer dizer ao demonstrar preocupação com o lixo deixado no ambiente?",
+          "opcoes": [
+            "Que devemos cuidar apenas dos lugares onde moramos.",
+            "Que a preservação ambiental é responsabilidade de todos.",
+            "Que somente os adultos devem cuidar da natureza.",
+            "Que pequenas atitudes não fazem diferença para o meio ambiente."
+          ],
+          "correta": "Que a preservação ambiental é responsabilidade de todos.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "tirinha",
+      "id": "armandinho-futuro-meio-ambiente",
+      "titulo": "Armandinho – Futuro do meio ambiente",
+      "credito": "BECK, Alexandre. Armandinho.",
+      "quadros": [
+        {
+          "imagem": "dia-1/armandinho-futuro-meio-ambiente-1.jpg",
+          "texto": "Quadro 1"
+        },
+        {
+          "imagem": "dia-1/armandinho-futuro-meio-ambiente-2.jpg",
+          "texto": "Quadro 2"
+        },
+        {
+          "imagem": "dia-1/armandinho-futuro-meio-ambiente-3.jpg",
+          "texto": "Quadro 3"
+        }
+      ],
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso contribui para a crítica apresentada na tirinha?",
+          "opcoes": [
+            "Ironia",
+            "Rima",
+            "Onomatopeia",
+            "Comparação"
+          ],
+          "correta": "Ironia",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "Qual é a principal preocupação apresentada na tirinha?",
+          "opcoes": [
+            "A falta de interesse das crianças por brincadeiras.",
+            "A responsabilidade das gerações atuais em preservar o meio ambiente para o futuro.",
+            "A dificuldade de encontrar lugares para construir casas.",
+            "A necessidade de aumentar a produção industrial."
+          ],
+          "correta": "A responsabilidade das gerações atuais em preservar o meio ambiente para o futuro.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "tirinha",
+      "id": "calvin-sentido-da-vida",
+      "titulo": "Calvin e Haroldo – O sentido da vida",
+      "credito": "WATTERSON, Bill. Calvin e Haroldo.",
+      "quadros": [
+        {
+          "imagem": "dia-1/calvin-sentido-da-vida-1.jpg",
+          "texto": "Quadro 1"
+        },
+        {
+          "imagem": "dia-1/calvin-sentido-da-vida-2.jpg",
+          "texto": "Quadro 2"
+        },
+        {
+          "imagem": "dia-1/calvin-sentido-da-vida-3.jpg",
+          "texto": "Quadro 3"
+        }
+      ],
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso é utilizado para produzir humor na tirinha?",
+          "opcoes": [
+            "Ironia",
+            "Onomatopeia",
+            "Comparação",
+            "Metáfora"
+          ],
+          "correta": "Ironia",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "Por que a fala de Calvin provoca humor?",
+          "opcoes": [
+            "Porque ele demonstra grande interesse em realizar suas atividades escolares.",
+            "Porque utiliza uma questão filosófica para evitar ou adiar uma responsabilidade.",
+            "Porque não entende o conteúdo da aula.",
+            "Porque está tentando ensinar algo a Haroldo."
+          ],
+          "correta": "Porque utiliza uma questão filosófica para evitar ou adiar uma responsabilidade.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "tirinha",
+      "id": "calvin-brincadeira-com-palavras",
+      "titulo": "Calvin e Haroldo – A brincadeira com as palavras",
+      "credito": "WATTERSON, Bill. Calvin e Haroldo.",
+      "quadros": [
+        {
+          "imagem": "dia-1/calvin-brincadeira-com-palavras-1.jpg",
+          "texto": "Quadro 1"
+        },
+        {
+          "imagem": "dia-1/calvin-brincadeira-com-palavras-2.jpg",
+          "texto": "Quadro 2"
+        },
+        {
+          "imagem": "dia-1/calvin-brincadeira-com-palavras-3.jpg",
+          "texto": "Quadro 3"
+        }
+      ],
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso linguístico é responsável pelo humor da tirinha?",
+          "opcoes": [
+            "Trocadilho",
+            "Hipérbole",
+            "Metáfora",
+            "Personificação"
+          ],
+          "correta": "Trocadilho",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "Por que a escolha das palavras provoca humor?",
+          "opcoes": [
+            "Porque as palavras apresentam significados ou sons que permitem uma interpretação inesperada.",
+            "Porque os personagens utilizam palavras estrangeiras.",
+            "Porque a conversa não apresenta nenhuma relação entre as falas.",
+            "Porque os personagens repetem a mesma frase várias vezes."
+          ],
+          "correta": "Porque as palavras apresentam significados ou sons que permitem uma interpretação inesperada.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "tirinha",
+      "id": "chico-bento-preconceito-linguistico",
+      "titulo": "Chico Bento – Preconceito linguístico",
+      "credito": "SOUSA, Mauricio de. Chico Bento.",
+      "quadros": [
+        {
+          "imagem": "dia-1/chico-bento-preconceito-linguistico-1.jpg",
+          "texto": "Quadro 1"
+        },
+        {
+          "imagem": "dia-1/chico-bento-preconceito-linguistico-2.jpg",
+          "texto": "Quadro 2"
+        },
+        {
+          "imagem": "dia-1/chico-bento-preconceito-linguistico-3.jpg",
+          "texto": "Quadro 3"
+        }
+      ],
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso predomina na crítica apresentada pela tirinha?",
+          "opcoes": [
+            "Crítica social",
+            "Hipérbole",
+            "Onomatopeia",
+            "Comparação"
+          ],
+          "correta": "Crítica social",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "Qual problema social é abordado na tirinha?",
+          "opcoes": [
+            "A dificuldade de aprender uma língua estrangeira.",
+            "O preconceito contra pessoas que utilizam diferentes variedades da língua portuguesa.",
+            "A falta de interesse pela leitura.",
+            "A dificuldade de comunicação entre pessoas de diferentes países."
+          ],
+          "correta": "O preconceito contra pessoas que utilizam diferentes variedades da língua portuguesa.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "tirinha",
+      "id": "recruta-zero-esconderijo",
+      "titulo": "Recruta Zero – O esconderijo",
+      "credito": "WALKER, Mort. Recruta Zero.",
+      "quadros": [
+        {
+          "imagem": "dia-1/recruta-zero-esconderijo-1.jpg",
+          "texto": "Quadro 1"
+        },
+        {
+          "imagem": "dia-1/recruta-zero-esconderijo-2.jpg",
+          "texto": "Quadro 2"
+        },
+        {
+          "imagem": "dia-1/recruta-zero-esconderijo-3.jpg",
+          "texto": "Quadro 3"
+        }
+      ],
+      "perguntas": [
+        {
+          "enunciado": "O humor da tirinha é construído principalmente por:",
+          "opcoes": [
+            "Uma quebra de expectativa no desfecho.",
+            "Uma comparação entre personagens.",
+            "Uma repetição de sons",
+            "Uma descrição exagerada"
+          ],
+          "correta": "Uma quebra de expectativa no desfecho.",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "Por que o final da tirinha provoca humor?",
+          "opcoes": [
+            "Porque os personagens conseguem resolver o problema de maneira previsível.",
+            "Porque a solução encontrada pelos personagens é diferente daquela que o leitor esperava.",
+            "Porque os personagens não conseguem se comunicar.",
+            "Porque a história termina sem apresentar uma conclusão."
+          ],
+          "correta": "Porque a solução encontrada pelos personagens é diferente daquela que o leitor esperava.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "tirinha",
+      "id": "snoopy-esta-ocupado",
+      "titulo": "Snoopy – Está ocupado",
+      "credito": "SCHULZ, Charles M. Snoopy.",
+      "quadros": [
+        {
+          "imagem": "dia-1/snoopy-esta-ocupado-1.jpg",
+          "texto": "Quadro 1"
+        },
+        {
+          "imagem": "dia-1/snoopy-esta-ocupado-2.jpg",
+          "texto": "Quadro 2"
+        },
+        {
+          "imagem": "dia-1/snoopy-esta-ocupado-3.jpg",
+          "texto": "Quadro 3"
+        }
+      ],
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso é utilizado para criar humor na tirinha?",
+          "opcoes": [
+            "Ironia",
+            "Comparação",
+            "Hipérbole",
+            "Onomatopeia"
+          ],
+          "correta": "Ironia",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "Por que a situação apresentada é engraçada?",
+          "opcoes": [
+            "Porque Snoopy está realizando uma atividade muito importante.",
+            "Porque ele considera uma atividade simples, como dormir ou descansar, uma ocupação que justifica não fazer outra coisa.",
+            "Porque ele está atrasado para um compromisso.",
+            "Porque ele está tentando ensinar algo aos outros personagens."
+          ],
+          "correta": "Porque ele considera uma atividade simples, como dormir ou descansar, uma ocupação que justifica não fazer outra coisa.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "tirinha",
+      "id": "hagar-comida-anonima",
+      "titulo": "Hagar – A comida anônima",
+      "credito": "BROWNE, Dik. Hagar, o Horrível.",
+      "quadros": [
+        {
+          "imagem": "dia-1/hagar-comida-anonima-1.jpg",
+          "texto": "Quadro 1"
+        },
+        {
+          "imagem": "dia-1/hagar-comida-anonima-2.jpg",
+          "texto": "Quadro 2"
+        },
+        {
+          "imagem": "dia-1/hagar-comida-anonima-3.jpg",
+          "texto": "Quadro 3"
+        }
+      ],
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso é utilizado para provocar humor no desfecho?",
+          "opcoes": [
+            "Quebra de expectativa",
+            "Comparação",
+            "Hipérbole",
+            "Onomatopeia"
+          ],
+          "correta": "Quebra de expectativa",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "O que torna a resposta do personagem engraçada?",
+          "opcoes": [
+            "Ela apresenta uma explicação completamente diferente daquela que o leitor esperava.",
+            "Ela confirma exatamente o que os outros personagens imaginavam.",
+            "Ela demonstra que o personagem não gosta de comida.",
+            "Ela apresenta uma informação científica."
+          ],
+          "correta": "Ela apresenta uma explicação completamente diferente daquela que o leitor esperava.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "tirinha",
+      "id": "laerte-ricos-e-pobres",
+      "titulo": "Laerte – A desigualdade entre ricos e pobres",
+      "credito": "LAERTE.",
+      "quadros": [
+        {
+          "imagem": "dia-1/laerte-ricos-e-pobres-1.jpg",
+          "texto": "Quadro 1"
+        },
+        {
+          "imagem": "dia-1/laerte-ricos-e-pobres-2.jpg",
+          "texto": "Quadro 2"
+        },
+        {
+          "imagem": "dia-1/laerte-ricos-e-pobres-3.jpg",
+          "texto": "Quadro 3"
+        }
+      ],
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso é utilizado para criticar a postura apresentada na tirinha?",
+          "opcoes": [
+            "Ironia",
+            "Onomatopeia",
+            "Comparação",
+            "Hipérbole"
+          ],
+          "correta": "Ironia",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "Qual crítica social está presente na tirinha?",
+          "opcoes": [
+            "A dificuldade de encontrar empregos.",
+            "A inversão de valores em uma situação que deveria combater a desigualdade social.",
+            "A falta de interesse das pessoas pela política.",
+            "A dificuldade de administrar uma cidade."
+          ],
+          "correta": "A inversão de valores em uma situação que deveria combater a desigualdade social.",
+          "explicacao": ""
+        }
+      ]
     }
   ]
 }
