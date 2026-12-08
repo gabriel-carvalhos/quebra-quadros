@@ -5,22 +5,417 @@
   "emoji": "2️⃣",
   "itens": [
     {
+      "tipo": "charge",
+      "id": "charge-destruicao-amazonia",
+      "titulo": "A destruição da Amazônia",
+      "credito": "FRAGA, Gilmar. Amazônia. GZH.",
+      "imagem": "dia-2/charge-destruicao-amazonia.jpg",
+      "texto": "Charge: um indígena com celular diz que as queimadas e o desmatamento aumentaram 30%; um homem com motosserra, cercado de troncos cortados e fogo, responde que não vê desse jeito.",
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso visual é utilizado para reforçar a crítica da charge?",
+          "opcoes": ["Simbolismo visual", "Onomatopeia", "Comparação entre personagens", "Repetição de palavras"],
+          "correta": "Simbolismo visual",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "Qual crítica está sendo apresentada na charge?",
+          "opcoes": ["A dificuldade de comunicação entre as pessoas.", "O aumento das queimadas e do desmatamento e suas consequências para a natureza.", "A falta de interesse das crianças pela tecnologia.", "A necessidade de aumentar a produção agrícola."],
+          "correta": "O aumento das queimadas e do desmatamento e suas consequências para a natureza.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "charge",
+      "id": "charge-seres-humanos-racionais",
+      "titulo": "Seres Racionais?",
+      "credito": "LIMA, Clóvis. Charge. Educa e Recicla.",
+      "imagem": "dia-2/charge-seres-humanos-racionais.jpg",
+      "texto": "Charge: dois passarinhos em um galho; o maior explica que os humanos sujam a água e poluem o ar para gerar dinheiro, e o menor não entende por que são chamados de 'racionais'. Ao fundo, um caminhão carrega toras em um terreno desmatado.",
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso é utilizado na fala do passarinho para produzir humor e crítica?",
+          "opcoes": ["Ironia", "Hipérbole", "Onomatopeia", "Comparação"],
+          "correta": "Ironia",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "Por que o passarinho questiona o fato de os seres humanos serem chamados de racionais?",
+          "opcoes": ["Porque os seres humanos não conseguem construir cidades.", "Porque as atitudes humanas de destruição ambiental contradizem a ideia de racionalidade.", "Porque os animais são incapazes de compreender os seres humanos.", "Porque os seres humanos não sabem utilizar os recursos naturais."],
+          "correta": "Porque as atitudes humanas de destruição ambiental contradizem a ideia de racionalidade.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "charge",
+      "id": "charge-descaso-educacao-publica",
+      "titulo": "Reforma Ortográfica",
+      "credito": "MACHADO, Renato. Reforma ortográfica. Fonte: Rosa Pires (rosapiresart.wixsite.com).",
+      "imagem": "dia-2/charge-descaso-educacao-publica.jpg",
+      "texto": "Charge: em uma sala de aula precária, a professora pergunta o que mudou na frase 'É frequente o descaso com o ensino público!', escrita no quadro, e um aluno responde: 'Nada!'.",
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso linguístico é utilizado para produzir humor na charge?",
+          "opcoes": ["Duplo sentido", "Onomatopeia", "Hipérbole", "Comparação"],
+          "correta": "Duplo sentido",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "Por que o aluno responde que nada mudou na frase escrita no quadro?",
+          "opcoes": ["Porque ele não percebeu a mudança ortográfica.", "Porque a situação precária da escola demonstra que o descaso com a educação continua o mesmo.", "Porque a professora escreveu a frase incorretamente.", "Porque os alunos não estudaram a reforma ortográfica."],
+          "correta": "Porque a situação precária da escola demonstra que o descaso com a educação continua o mesmo.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "charge",
+      "id": "charge-corrupcao-dinheiro-publico",
+      "titulo": "A corrupção e os desvios de dinheiro público",
+      "credito": "FRAGA, Gilmar. Ranking de percepção da corrupção. GZH.",
+      "imagem": "dia-2/charge-corrupcao-dinheiro-publico.jpg",
+      "texto": "Charge 'Ranking de percepção da corrupção': o mapa do Brasil, de cara fechada, ao lado de um homem de terno com um copo na mão, que diz: 'Parabéns! No que tange aos desvios de emendas, eu fiz a minha parte!'.",
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso é utilizado na fala do personagem para produzir a crítica?",
+          "opcoes": ["Ironia", "Hipérbole", "Onomatopeia", "Comparação"],
+          "correta": "Ironia",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "O que a charge procura criticar?",
+          "opcoes": ["A dificuldade de administrar o dinheiro pessoal.", "A postura de políticos que tratam os desvios de dinheiro público como se fossem motivo de orgulho.", "A falta de interesse da população pela política.", "A dificuldade de organizar as contas de um município."],
+          "correta": "A postura de políticos que tratam os desvios de dinheiro público como se fossem motivo de orgulho.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "charge",
+      "id": "charge-poluicao-nas-cidades",
+      "titulo": "A poluição nas cidades",
+      "credito": "Brainly – Charge sobre meio ambiente.",
+      "imagem": "dia-2/charge-poluicao-nas-cidades.jpg",
+      "texto": "Charge: pessoas com cartazes 'Mais educação', 'Mais emprego' e 'Mais saúde', e uma árvore com o cartaz 'Menos poluição', em uma cidade cheia de fumaça e partículas de poluição.",
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso é utilizado na charge para chamar a atenção para o problema da poluição?",
+          "opcoes": ["Contraste entre as reivindicações da população e a situação ambiental.", "Repetição de palavras.", "Onomatopeia.", "Comparação entre animais."],
+          "correta": "Contraste entre as reivindicações da população e a situação ambiental.",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "Qual mensagem a charge procura transmitir?",
+          "opcoes": ["Que a poluição não interfere na qualidade de vida.", "Que as necessidades sociais são importantes, mas a preservação ambiental também precisa receber atenção.", "Que somente as empresas são responsáveis pela poluição.", "Que a população deve deixar de reivindicar melhorias sociais."],
+          "correta": "Que as necessidades sociais são importantes, mas a preservação ambiental também precisa receber atenção.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "charge",
+      "id": "charge-destruicao-florestas",
+      "titulo": "A destruição das florestas",
+      "credito": "GALVÃO, Jean. Amazônia. Folha de S.Paulo, 28 jun. 2003.",
+      "imagem": "dia-2/charge-destruicao-florestas.jpg",
+      "texto": "Charge 'Amazônia': à esquerda, perguntas e respostas ('Onde os pássaros moram?' 'Nos rios!'; 'Onde as árvores moram?' 'Nos rios!'); à direita, toras de madeira cortadas formam uma estrada que leva a uma pequena escola, de onde se diz 'Muito bem, classe!'.",
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso é utilizado para construir a crítica na charge?",
+          "opcoes": ["Ironia", "Onomatopeia", "Hipérbole", "Repetição"],
+          "correta": "Ironia",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "O que a situação apresentada representa?",
+          "opcoes": ["A importância da construção de escolas em áreas rurais.", "A contradição entre a necessidade de preservar a natureza e as ações humanas que provocam o desmatamento.", "A dificuldade de encontrar alimentos na floresta.", "A importância da exploração de madeira para a educação."],
+          "correta": "A contradição entre a necessidade de preservar a natureza e as ações humanas que provocam o desmatamento.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "id": "meme-nazare-confusa",
+      "titulo": "Nazaré",
+      "credito": "Museu de Memes – Nazaré Confusa.",
+      "imagem": "dia-2/meme-nazare-confusa.jpg",
+      "texto": "Meme: quatro imagens de uma mulher de expressão confusa sobre fórmulas matemáticas, com o texto 'Eu tentando lembrar qual foi a besteira que fiz depois de ouvir a minha mãe gritar o meu nome'.",
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso é utilizado pela imagem de Nazaré acompanhada de fórmulas matemáticas?",
+          "opcoes": ["Metáfora visual", "Onomatopeia", "Comparação", "Personificação"],
+          "correta": "Metáfora visual",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "O que a imagem de Nazaré acompanhada de fórmulas matemáticas representa?",
+          "opcoes": ["Uma pessoa tentando resolver uma prova de matemática.", "Uma pessoa completamente confusa diante de uma situação.", "Uma pessoa que está ensinando matemática.", "Uma pessoa que não gosta de estudar."],
+          "correta": "Uma pessoa completamente confusa diante de uma situação.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "id": "meme-chico-buarque-fome",
+      "titulo": "Chico Buarque",
+      "credito": "R7 – Chico Buarque faz sucesso com memes virais.",
+      "imagem": "dia-2/meme-chico-buarque-fome.jpg",
+      "texto": "Meme com duas fotos de um jovem: na primeira, sorrindo, com a legenda 'escovei os dentes'; na segunda, sério, com a legenda 'deu fome de novo'.",
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso é utilizado para produzir humor na imagem?",
+          "opcoes": ["Contraste entre duas situações", "Onomatopeia", "Personificação", "Hipérbole"],
+          "correta": "Contraste entre duas situações",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "Por que a imagem apresenta duas expressões diferentes do personagem?",
+          "opcoes": ["Para demonstrar que ele está triste por não poder comer.", "Para representar a mudança de humor entre as duas ações.", "Para mostrar que ele não gosta de escovar os dentes.", "Para demonstrar que ele está cansado."],
+          "correta": "Para representar a mudança de humor entre as duas ações.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "id": "meme-drake-procrastinacao",
+      "titulo": "Procrastinando",
+      "credito": "Pinterest – Memes educativos.",
+      "imagem": "dia-2/meme-drake-procrastinacao.jpg",
+      "texto": "Meme em quatro partes: um homem de jaqueta laranja recusa 'Fazer o trabalho com antecedência' e aprova 'Fazer o trabalho um dia antes da data de entrega para ter emoção'.",
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso é utilizado para produzir humor no meme?",
+          "opcoes": ["Comparação", "Onomatopeia", "Personificação", "Eufemismo"],
+          "correta": "Comparação",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "Qual comportamento do estudante está sendo representado?",
+          "opcoes": ["A organização e o planejamento dos estudos.", "O hábito de deixar os trabalhos para a última hora.", "A dificuldade de compreender as atividades escolares.", "A falta de interesse em realizar trabalhos em grupo."],
+          "correta": "O hábito de deixar os trabalhos para a última hora.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "id": "meme-fases-do-estudo",
+      "titulo": "As fases do estudo",
+      "credito": "Estratégia Concursos – Passos de Gigante.",
+      "imagem": "dia-2/meme-fases-do-estudo.jpg",
+      "texto": "Meme 'Fases do Estudo' com cinco quadros de rostos desenhados: Negação, Raiva, Negociação, Depressão e Aceitação, cada um com uma frase sobre estudar para a prova.",
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso é utilizado para representar as diferentes reações do estudante diante dos estudos?",
+          "opcoes": ["Exagero e caricatura", "Onomatopeia e Ironia", "Comparação sonora e Metáfora", "Eufemismo e Sinestesia"],
+          "correta": "Exagero e caricatura",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "Qual situação do cotidiano escolar é representada no meme?",
+          "opcoes": ["A evolução do desempenho de um estudante ao longo do ano.", "As diferentes reações de um estudante antes de uma prova.", "A dificuldade de escolher uma disciplina para estudar.", "A importância de estudar somente na véspera das provas."],
+          "correta": "As diferentes reações de um estudante antes de uma prova.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "id": "meme-mr-bean-prova",
+      "titulo": "Na hora da prova",
+      "credito": "T&M Uniformes – Meme sobre provas.",
+      "imagem": "dia-2/meme-mr-bean-prova.jpg",
+      "texto": "Meme em três partes: 'Uma semana antes da prova', um homem relaxa na praia; 'Na madrugada do dia da prova', ele mantém os olhos abertos com palitos; 'Na hora da prova!', ele cobre o rosto, desesperado.",
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso é utilizado para criar humor na imagem?",
+          "opcoes": ["Exagero", "Comparação sonora", "Onomatopeia", "Eufemismo"],
+          "correta": "Exagero",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "O que o meme procura representar?",
+          "opcoes": ["A tranquilidade de um estudante que se preparou com antecedência.", "A diferença de humor antes e depois de uma avaliação.", "A dificuldade de chegar à escola no horário.", "A felicidade de terminar uma avaliação."],
+          "correta": "A diferença de humor antes e depois de uma avaliação.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "id": "meme-gato-segundas-feiras",
+      "titulo": "Segundas-Feiras",
+      "credito": "Canva – Criar memes.",
+      "imagem": "dia-2/meme-gato-segundas-feiras.jpg",
+      "texto": "Meme: um gato cinza de cara fechada, com o texto 'Não odeio as segundas' no alto e 'As segundas que me odeiam' embaixo.",
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso é utilizado na frase 'Não odeio as segundas, as segundas que me odeiam'?",
+          "opcoes": ["Personificação", "Onomatopeia", "Comparação", "Repetição"],
+          "correta": "Personificação",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "Qual é o sentido humorístico da frase?",
+          "opcoes": ["A frase indica que os dias da semana possuem sentimentos.", "A frase brinca com a sensação de que as segundas-feiras são desagradáveis.", "A frase sugere que o gato prefere trabalhar durante os finais de semana.", "A frase revela a preocupação do personagem com a passagem do tempo."],
+          "correta": "A frase brinca com a sensação de que as segundas-feiras são desagradáveis.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "id": "meme-professora-prova-lagrimas",
+      "titulo": "O que vai cair na prova?",
+      "credito": "INEP – ENADE 2024, questão 39.",
+      "imagem": "dia-2/meme-professora-prova-lagrimas.jpg",
+      "texto": "Meme: retrato de um professor de barba, com giz na mão, sob a pergunta 'Professor, o que vai cair na prova?'; a resposta, embaixo, é 'Lágrimas'.",
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso contribui para o humor na resposta da professora?",
+          "opcoes": ["Ironia e exagero", "Comparação", "Onomatopeia", "Personificação"],
+          "correta": "Ironia e exagero",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "O que a professor quer transmitir com a resposta 'Suas lágrimas'?",
+          "opcoes": ["Que a prova será fácil.", "Que os estudantes não precisarão estudar.", "Que a prova será difícil.", "Que os estudantes deverão levar lenços para a avaliação."],
+          "correta": "Que a prova será difícil.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "id": "meme-trabalho-ultima-hora",
+      "titulo": "Procrastinando II",
+      "credito": "Memedroid – Trabalho escolar.",
+      "imagem": "dia-2/meme-trabalho-ultima-hora.jpg",
+      "texto": "Meme em quatro quadros com o mesmo rosto rindo: '30 dias para entregar o trabalho: tem muito tempo ainda!'; '15 dias: tem muito tempo ainda!'; '1 dia: amanhã eu faço!'; 'no dia da entrega: fêssora! pode trazer amanhã?'.",
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso é utilizado para produzir humor na sequência de situações?",
+          "opcoes": ["Repetição e exagero", "Onomatopeia", "Comparação sonora", "Eufemismo"],
+          "correta": "Repetição e exagero",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "Qual comportamento do estudante é criticado no meme?",
+          "opcoes": ["A dificuldade de realizar trabalhos em grupo.", "O hábito de adiar as tarefas até que o prazo esteja acabando.", "A falta de interesse em frequentar a escola.", "A dificuldade de compreender as instruções do professor."],
+          "correta": "O hábito de adiar as tarefas até que o prazo esteja acabando.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "id": "meme-fusca",
+      "titulo": "Fusca",
+      "credito": "",
+      "imagem": "dia-2/meme-fusca.jpg",
+      "texto": "Meme: a pergunta 'O que você quer ser quando crescer?' ao lado de um mapa do estado de Sergipe, sobre duas fotos de um fusca azul.",
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso é utilizado para construir o humor do meme?",
+          "opcoes": ["Trocadilho", "Onomatopeia", "Comparação sonora", "Eufemismo"],
+          "correta": "Trocadilho",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "O efeito de humor do texto é construído principalmente por meio de:",
+          "opcoes": ["uma crítica social à falta de investimentos em infraestrutura rodoviária no Nordeste brasileiro.", "um jogo de palavras baseado na semelhança sonora entre o nome do veículo e uma unidade federativa do Brasil.", "uma hipérbole visual que exagera o tamanho real do estado de Sergipe em comparação aos estados vizinhos.", "uma metáfora sobre o desejo de mobilidade urbana e o crescimento econômico da frota de carros antigos.", "uma ironia baseada no fato de automóveis serem objetos inanimados incapazes de crescer fisicamente."],
+          "correta": "um jogo de palavras baseado na semelhança sonora entre o nome do veículo e uma unidade federativa do Brasil.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "id": "meme-enem",
+      "titulo": "ENEM",
+      "credito": "",
+      "imagem": "dia-2/meme-enem.jpg",
+      "texto": "Meme: um personagem de desenho de cabelo laranja, com olhar desconfiado, e o texto 'A pessoa vai fazer ENEM, ENEM estuda!'.",
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso é utilizado para construir o humor do meme?",
+          "opcoes": ["Trocadilho", "Onomatopeia", "Comparação sonora", "Eufemismo"],
+          "correta": "Trocadilho",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "O efeito de humor do texto é construído principalmente por meio de:",
+          "opcoes": ["uma metáfora que compara o exame nacional à rotina cansativa dos estudantes.", "um trocadilho baseado na semelhança sonora entre a sigla e a locução 'e nem'.", "uma antítese que opõe a vontade de passar na prova ao medo da reprovação.", "um eufemismo utilizado para suavizar a crítica aos alunos que não se preparam.", "uma hipérbole que exagera a dificuldade das questões aplicadas no exame."],
+          "correta": "um trocadilho baseado na semelhança sonora entre a sigla e a locução 'e nem'.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "id": "meme-dinossauro",
+      "titulo": "Dinossauro",
+      "credito": "",
+      "imagem": "dia-2/meme-dinossauro.jpg",
+      "texto": "Meme em dois quadros: um dinossauro persegue crianças, com a legenda 'Vamos comer crianças.'; depois, o dinossauro à mesa com as crianças, com 'Vamos comer, crianças.' e 'A vírgula salva vidas'.",
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso é utilizado para construir o humor do meme?",
+          "opcoes": ["Ambiguidade da pontuação", "Onomatopeia", "Comparação sonora", "Eufemismo"],
+          "correta": "Ambiguidade da pontuação",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "Qual é a principal função da vírgula no segundo quadrinho?",
+          "opcoes": ["Indicar que o dinossauro está fazendo uma pergunta para as crianças.", "Separar o chamamento (vocativo), mostrando que o dinossauro está convidando as crianças para refeição.", "Demonstrar que as crianças estão com medo e fugindo do dinossauro na hora do jantar.", "Substituir o ponto final para indicar que a frase ainda não acabou."],
+          "correta": "Separar o chamamento (vocativo), mostrando que o dinossauro está convidando as crianças para refeição.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
       "tipo": "tirinha",
-      "id": "critica-1",
-      "titulo": "O consumo sem fim",
-      "credito": "Nome do autor / veículo, ano",
+      "id": "o-que-quer-ser-quando-crescer",
+      "titulo": "O que vai ser quando crescer?",
+      "credito": "Memedroid – Fusca Azul (BartolomeuSimpson).",
       "quadros": [
-        { "imagem": "dia-2/consumo-1.png", "texto": "Quadro 1" },
-        { "imagem": "dia-2/consumo-2.png", "texto": "Quadro 2" },
-        { "imagem": "dia-2/consumo-3.png", "texto": "Quadro 3" }
+        { "imagem": "dia-2/o-que-quer-ser-quando-crescer-1.png", "texto": "Quadro 1" },
+        { "imagem": "dia-2/o-que-quer-ser-quando-crescer-2.png", "texto": "Quadro 2" },
+        { "imagem": "dia-2/o-que-quer-ser-quando-crescer-3.png", "texto": "Quadro 3" }
       ],
       "perguntas": [
         {
-          "enunciado": "Qual é o principal alvo da crítica?",
-          "opcoes": ["O consumismo", "A falta de planejamento", "A política", "A escola"],
-          "correta": "O consumismo",
-          "explicacao": "A personagem está sempre querendo comprar mais."
+          "enunciado": "Qual recurso é utilizado para construir o humor do meme?",
+          "opcoes": ["Associação de imagens e jogo de palavras.", "Onomatopeia.", "Hipérbole.", "Personificação."],
+          "correta": "Associação de imagens e jogo de palavras.",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "Como o meme responde à pergunta 'O que você quer ser quando crescer?'?",
+          "opcoes": ["Apresentando uma profissão que exige conhecimentos de geografia.", "Utilizando imagens de um estado brasileiro e de automóveis para construir uma resposta inesperada e humorística.", "Demonstrando que a pessoa deseja trabalhar com automóveis.", "Mostrando que a pessoa pretende morar em Sergipe."],
+          "correta": "Utilizando imagens de um estado brasileiro e de automóveis para construir uma resposta inesperada e humorística.",
+          "explicacao": ""
         }
+      ]
+    },
+    {
+      "tipo": "tirinha",
+      "id": "instagram",
+      "titulo": "Instagram",
+      "credito": "",
+      "quadros": [
+        { "imagem": "dia-2/instagram-1.png", "texto": "Quadro 1" },
+        { "imagem": "dia-2/instagram-2.png", "texto": "Quadro 2" },
+        { "imagem": "dia-2/instagram-3.png", "texto": "Quadro 3" },
+        { "imagem": "dia-2/instagram-4.png", "texto": "Quadro 4" }
+      ],
+      "perguntas": [
+        { "enunciado": "Qual crítica às redes sociais é construída no desfecho da tirinha?", "opcoes": [ "O Instagram funciona como um ambiente que alimenta tanto a vaidade quanto a comparação social negativa e a frustração.", "Os usuários de redes sociais costumam esconder suas conquistas profissionais para evitar o julgamento alheio.", "A plataforma exige que os frequentadores tenham boa aparência física para poderem criar uma conta.", "As redes sociais promovem encontros presenciais que ajudam a reduzir a insegurança das pessoas." ], "correta": "O Instagram funciona como um ambiente que alimenta tanto a vaidade quanto a comparação social negativa e a frustração.", "explicacao": "No último quadrinho, os dois personagens com desejos opostos — um buscando inflar o ego e o outro querendo se sentir ainda pior — são conduzidos para o mesmo lugar, o Instagram, criticando como a vitrine idealizada da rede social reforça a autopromoção e a sensação de insuficiência." }
       ]
     }
   ]
