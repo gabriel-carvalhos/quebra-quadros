@@ -289,15 +289,15 @@
       "credito": "QUINO. Mafalda.",
       "quadros": [
         {
-          "imagem": "dia-1/mafalda-consumismo-1.jpg",
+          "imagem": "dia-1/mafalda_consumismo_quadro_1.png",
           "texto": "Quadro 1"
         },
         {
-          "imagem": "dia-1/mafalda-consumismo-2.jpg",
+          "imagem": "dia-1/mafalda_consumismo_quadro_2.png",
           "texto": "Quadro 2"
         },
         {
-          "imagem": "dia-1/mafalda-consumismo-3.jpg",
+          "imagem": "dia-1/mafalda_consumismo_quadro_3.png",
           "texto": "Quadro 3"
         }
       ],
@@ -333,16 +333,20 @@
       "credito": "QUINO. Mafalda.",
       "quadros": [
         {
-          "imagem": "dia-1/mafalda-desigualdade-1.jpg",
+          "imagem": "dia-1/mafalda_desigualdade_quadro_1.png",
           "texto": "Quadro 1"
         },
         {
-          "imagem": "dia-1/mafalda-desigualdade-2.jpg",
+          "imagem": "dia-1/mafalda_desigualdade_quadro_2.png",
           "texto": "Quadro 2"
         },
         {
-          "imagem": "dia-1/mafalda-desigualdade-3.jpg",
+          "imagem": "dia-1/mafalda_desigualdade_quadro_3.png",
           "texto": "Quadro 3"
+        },
+        {
+          "imagem": "dia-1/mafalda_desigualdade_quadro_4.png",
+          "texto": "Quadro 4"
         }
       ],
       "perguntas": [
@@ -377,16 +381,20 @@
       "credito": "QUINO. Mafalda.",
       "quadros": [
         {
-          "imagem": "dia-1/mafalda-televisao-e-cultura-1.jpg",
+          "imagem": "dia-1/mafalda_televisao_cultura_quadro_1.png",
           "texto": "Quadro 1"
         },
         {
-          "imagem": "dia-1/mafalda-televisao-e-cultura-2.jpg",
+          "imagem": "dia-1/mafalda_televisao_cultura_quadro_2.png",
           "texto": "Quadro 2"
         },
         {
-          "imagem": "dia-1/mafalda-televisao-e-cultura-3.jpg",
+          "imagem": "dia-1/mafalda_televisao_cultura_quadro_3.png",
           "texto": "Quadro 3"
+        },
+        {
+          "imagem": "dia-1/mafalda_televisao_cultura_quadro_4.png",
+          "texto": "Quadro 4"
         }
       ],
       "perguntas": [
@@ -421,15 +429,15 @@
       "credito": "BECK, Alexandre. Armandinho.",
       "quadros": [
         {
-          "imagem": "dia-1/armandinho-meio-ambiente-1.jpg",
+          "imagem": "dia-1/armandinho_preservacao_quadro_1.png",
           "texto": "Quadro 1"
         },
         {
-          "imagem": "dia-1/armandinho-meio-ambiente-2.jpg",
+          "imagem": "dia-1/armandinho_preservacao_quadro_2.png",
           "texto": "Quadro 2"
         },
         {
-          "imagem": "dia-1/armandinho-meio-ambiente-3.jpg",
+          "imagem": "dia-1/armandinho_preservacao_quadro_3.png",
           "texto": "Quadro 3"
         }
       ],
@@ -465,15 +473,15 @@
       "credito": "BECK, Alexandre. Armandinho.",
       "quadros": [
         {
-          "imagem": "dia-1/armandinho-futuro-meio-ambiente-1.jpg",
+          "imagem": "dia-1/armandinho_futuro_quadro_1.png",
           "texto": "Quadro 1"
         },
         {
-          "imagem": "dia-1/armandinho-futuro-meio-ambiente-2.jpg",
+          "imagem": "dia-1/armandinho_futuro_quadro_2.png",
           "texto": "Quadro 2"
         },
         {
-          "imagem": "dia-1/armandinho-futuro-meio-ambiente-3.jpg",
+          "imagem": "dia-1/armandinho_futuro_quadro_3.png",
           "texto": "Quadro 3"
         }
       ],
@@ -509,16 +517,20 @@
       "credito": "WATTERSON, Bill. Calvin e Haroldo.",
       "quadros": [
         {
-          "imagem": "dia-1/calvin-sentido-da-vida-1.jpg",
+          "imagem": "dia-1/calvin_sentido_da_vida_quadro_1.png",
           "texto": "Quadro 1"
         },
         {
-          "imagem": "dia-1/calvin-sentido-da-vida-2.jpg",
+          "imagem": "dia-1/calvin_sentido_da_vida_quadro_2.png",
           "texto": "Quadro 2"
         },
         {
-          "imagem": "dia-1/calvin-sentido-da-vida-3.jpg",
+          "imagem": "dia-1/calvin_sentido_da_vida_quadro_3.png",
           "texto": "Quadro 3"
+        },
+        {
+          "imagem": "dia-1/calvin_sentido_da_vida_quadro_4.png",
+          "texto": "Quadro 4"
         }
       ],
       "perguntas": [
@@ -553,16 +565,20 @@
       "credito": "WATTERSON, Bill. Calvin e Haroldo.",
       "quadros": [
         {
-          "imagem": "dia-1/calvin-brincadeira-com-palavras-1.jpg",
+          "imagem": "dia-1/calvin_brincadeira_palavras_quadro_1.png",
           "texto": "Quadro 1"
         },
         {
-          "imagem": "dia-1/calvin-brincadeira-com-palavras-2.jpg",
+          "imagem": "dia-1/calvin_brincadeira_palavras_quadro_2.png",
           "texto": "Quadro 2"
         },
         {
-          "imagem": "dia-1/calvin-brincadeira-com-palavras-3.jpg",
+          "imagem": "dia-1/calvin_brincadeira_palavras_quadro_3.png",
           "texto": "Quadro 3"
+        },
+        {
+          "imagem": "dia-1/calvin_brincadeira_palavras_quadro_4.png",
+          "texto": "Quadro 4"
         }
       ],
       "perguntas": [
@@ -597,16 +613,20 @@
       "credito": "SOUSA, Mauricio de. Chico Bento.",
       "quadros": [
         {
-          "imagem": "dia-1/chico-bento-preconceito-linguistico-1.jpg",
+          "imagem": "dia-1/chico_bento_preconceito_quadro_1.png",
           "texto": "Quadro 1"
         },
         {
-          "imagem": "dia-1/chico-bento-preconceito-linguistico-2.jpg",
+          "imagem": "dia-1/chico_bento_preconceito_quadro_2.png",
           "texto": "Quadro 2"
         },
         {
-          "imagem": "dia-1/chico-bento-preconceito-linguistico-3.jpg",
+          "imagem": "dia-1/chico_bento_preconceito_quadro_3.png",
           "texto": "Quadro 3"
+        },
+        {
+          "imagem": "dia-1/chico_bento_preconceito_quadro_4.png",
+          "texto": "Quadro 4"
         }
       ],
       "perguntas": [
@@ -641,15 +661,15 @@
       "credito": "WALKER, Mort. Recruta Zero.",
       "quadros": [
         {
-          "imagem": "dia-1/recruta-zero-esconderijo-1.jpg",
+          "imagem": "dia-1/recruta_zero_quadro_1.png",
           "texto": "Quadro 1"
         },
         {
-          "imagem": "dia-1/recruta-zero-esconderijo-2.jpg",
+          "imagem": "dia-1/recruta_zero_quadro_2.png",
           "texto": "Quadro 2"
         },
         {
-          "imagem": "dia-1/recruta-zero-esconderijo-3.jpg",
+          "imagem": "dia-1/recruta_zero_quadro_3.png",
           "texto": "Quadro 3"
         }
       ],
@@ -685,16 +705,20 @@
       "credito": "SCHULZ, Charles M. Snoopy.",
       "quadros": [
         {
-          "imagem": "dia-1/snoopy-esta-ocupado-1.jpg",
+          "imagem": "dia-1/snoopy_ocupado_quadro_1.png",
           "texto": "Quadro 1"
         },
         {
-          "imagem": "dia-1/snoopy-esta-ocupado-2.jpg",
+          "imagem": "dia-1/snoopy_ocupado_quadro_2.png",
           "texto": "Quadro 2"
         },
         {
-          "imagem": "dia-1/snoopy-esta-ocupado-3.jpg",
+          "imagem": "dia-1/snoopy_ocupado_quadro_3.png",
           "texto": "Quadro 3"
+        },
+        {
+          "imagem": "dia-1/snoopy_ocupado_quadro_4.png",
+          "texto": "Quadro 4"
         }
       ],
       "perguntas": [
@@ -729,16 +753,12 @@
       "credito": "BROWNE, Dik. Hagar, o Horrível.",
       "quadros": [
         {
-          "imagem": "dia-1/hagar-comida-anonima-1.jpg",
+          "imagem": "dia-1/hagar_comida_anonima_quadro_1.png",
           "texto": "Quadro 1"
         },
         {
-          "imagem": "dia-1/hagar-comida-anonima-2.jpg",
+          "imagem": "dia-1/hagar_comida_anonima_quadro_2.png",
           "texto": "Quadro 2"
-        },
-        {
-          "imagem": "dia-1/hagar-comida-anonima-3.jpg",
-          "texto": "Quadro 3"
         }
       ],
       "perguntas": [
@@ -773,16 +793,20 @@
       "credito": "LAERTE.",
       "quadros": [
         {
-          "imagem": "dia-1/laerte-ricos-e-pobres-1.jpg",
+          "imagem": "dia-1/laerte_desigualdade_quadro_1.png",
           "texto": "Quadro 1"
         },
         {
-          "imagem": "dia-1/laerte-ricos-e-pobres-2.jpg",
+          "imagem": "dia-1/laerte_desigualdade_quadro_2.png",
           "texto": "Quadro 2"
         },
         {
-          "imagem": "dia-1/laerte-ricos-e-pobres-3.jpg",
+          "imagem": "dia-1/laerte_desigualdade_quadro_3.png",
           "texto": "Quadro 3"
+        },
+        {
+          "imagem": "dia-1/laerte_desigualdade_quadro_4.png",
+          "texto": "Quadro 4"
         }
       ],
       "perguntas": [
