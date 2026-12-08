@@ -1,15 +1,22 @@
 import { useState } from "react";
 import { embaralhar } from "../lib/embaralhar";
+import { PONTOS_PERGUNTA } from "../lib/pontos";
 import Quadro from "./Quadro";
 import Mensagem from "./Mensagem";
 import Botao from "./Botao";
 
 /** Uma pergunta de múltipla escolha. Reinicia sozinha quando a `key` muda. */
-function Pergunta({ pergunta, ultima, aoAvancar }) {
-  const [resposta, setResposta] = useState(null);
+function Pergunta({ pergunta, ultima, registrar, aoAvancar }) {
+  const [erradas, setErradas] = useState([]);
+  const [ganho, setGanho] = useState(null); // null = ainda não acertou
   // as opções são embaralhadas, a menos que a pergunta peça "ordemFixa": true
   const [opcoes] = useState(() => (pergunta.ordemFixa ? pergunta.opcoes : embaralhar(pergunta.opcoes)));
-  const acertou = resposta === pergunta.correta;
+  const acertou = ganho !== null;
+
+  const escolher = (o) => {
+    if (o === pergunta.correta) setGanho(registrar(erradas.length + 1, PONTOS_PERGUNTA));
+    else setErradas([...erradas, o]);
+  };
 
   return (
     <>
@@ -19,19 +26,19 @@ function Pergunta({ pergunta, ultima, aoAvancar }) {
         {opcoes.map((o) => (
           <Botao
             key={o}
-            variante={resposta === o ? (o === pergunta.correta ? "certo" : "erro") : "opcao"}
-            disabled={acertou}
-            onClick={() => setResposta(o)}
+            variante={erradas.includes(o) ? "erro" : acertou && o === pergunta.correta ? "certo" : "opcao"}
+            disabled={acertou || erradas.includes(o)}
+            onClick={() => escolher(o)}
           >
             {o}
           </Botao>
         ))}
       </div>
 
-      {resposta && !acertou && <Mensagem tipo="ruim">❌ Não foi esse. Tente outra opção.</Mensagem>}
+      {erradas.length > 0 && !acertou && <Mensagem tipo="ruim">❌ Não foi esse. Tente outra opção.</Mensagem>}
       {acertou && (
         <>
-          <Mensagem tipo="bom">✅ Correto! {pergunta.explicacao}</Mensagem>
+          <Mensagem tipo="bom">✅ Correto! {ganho > 0 && <b>+{ganho} pts</b>} {pergunta.explicacao}</Mensagem>
           <Botao onClick={aoAvancar}>{ultima ? "Concluir" : "Próxima pergunta"}</Botao>
         </>
       )}
@@ -40,7 +47,7 @@ function Pergunta({ pergunta, ultima, aoAvancar }) {
 }
 
 /** Perguntas do item (tirinha, charge ou meme), uma de cada vez. */
-export default function EtapaPergunta({ quadros, perguntas, aoProxima }) {
+export default function EtapaPergunta({ quadros, perguntas, registrar, aoProxima }) {
   const [n, setN] = useState(0);
   const ultima = n === perguntas.length - 1;
   const unico = quadros.length === 1; // charge/meme: imagem única, centralizada
@@ -59,6 +66,7 @@ export default function EtapaPergunta({ quadros, perguntas, aoProxima }) {
         key={n}
         pergunta={perguntas[n]}
         ultima={ultima}
+        registrar={registrar}
         aoAvancar={() => (ultima ? aoProxima() : setN(n + 1))}
       />
     </>

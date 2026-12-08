@@ -22,6 +22,13 @@ export function validarDados(trilhas) {
         if (!q.imagem && !q.texto) console.warn(`${ctx}: quadro sem "imagem" nem "texto".`);
         if (q.imagem && !urlImagem(q.imagem)) console.warn(`${ctx}: imagem não encontrada em assets/tirinhas: ${q.imagem}`);
       });
+      if (item.caca) {
+        if (item.quadros.length !== 1) console.warn(`${ctx}: "caca" só funciona em itens de imagem única (charge ou meme).`);
+        if (!item.caca.alvos?.length) console.warn(`${ctx}: "caca" precisa de pelo menos 1 alvo em "alvos".`);
+        item.caca.alvos?.forEach((a, i) => {
+          if (!(a.x >= 0 && a.x <= 100 && a.y >= 0 && a.y <= 100)) console.warn(`${ctx}: alvo ${i + 1} deve ter x e y entre 0 e 100.`);
+        });
+      }
       if (!item.perguntas?.length) console.warn(`${ctx}: precisa de pelo menos 1 pergunta.`);
       item.perguntas?.forEach((p, i) => {
         if (!p.opcoes || p.opcoes.length < 2) console.warn(`${ctx}, pergunta ${i + 1}: precisa de pelo menos 2 opções.`);

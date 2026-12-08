@@ -11,6 +11,7 @@
       "credito": "FRAGA, Gilmar. Amazônia. GZH.",
       "imagem": "dia-2/charge-destruicao-amazonia.jpg",
       "texto": "Charge: um indígena com celular diz que as queimadas e o desmatamento aumentaram 30%; um homem com motosserra, cercado de troncos cortados e fogo, responde que não vê desse jeito.",
+      "caca": { "enunciado": "Toque no personagem que representa a causa do problema criticado.", "alvos": [{ "x": 70, "y": 50 }, { "x": 86, "y": 57 }], "raio": 14, "dica": "Procure quem segura a ferramenta de derrubar árvores." },
       "perguntas": [
         {
           "enunciado": "Qual recurso visual é utilizado para reforçar a crítica da charge?",
@@ -33,6 +34,7 @@
       "credito": "LIMA, Clóvis. Charge. Educa e Recicla.",
       "imagem": "dia-2/charge-seres-humanos-racionais.jpg",
       "texto": "Charge: dois passarinhos em um galho; o maior explica que os humanos sujam a água e poluem o ar para gerar dinheiro, e o menor não entende por que são chamados de 'racionais'. Ao fundo, um caminhão carrega toras em um terreno desmatado.",
+      "caca": { "enunciado": "Toque no elemento da charge que contradiz a ideia de que os humanos são 'racionais'.", "alvos": [{ "x": 25, "y": 76 }], "raio": 15, "dica": "Olhe para o que acontece lá embaixo, no terreno." },
       "perguntas": [
         {
           "enunciado": "Qual recurso é utilizado na fala do passarinho para produzir humor e crítica?",
@@ -55,6 +57,7 @@
       "credito": "MACHADO, Renato. Reforma ortográfica. Fonte: Rosa Pires (rosapiresart.wixsite.com).",
       "imagem": "dia-2/charge-descaso-educacao-publica.jpg",
       "texto": "Charge: em uma sala de aula precária, a professora pergunta o que mudou na frase 'É frequente o descaso com o ensino público!', escrita no quadro, e um aluno responde: 'Nada!'.",
+      "caca": { "enunciado": "Toque no ponto que revela o duplo sentido da resposta do aluno.", "alvos": [{ "x": 13, "y": 44 }, { "x": 78, "y": 37 }], "raio": 14, "dica": "Compare a frase do quadro com a resposta do aluno." },
       "perguntas": [
         {
           "enunciado": "Qual recurso linguístico é utilizado para produzir humor na charge?",
@@ -77,6 +80,7 @@
       "credito": "FRAGA, Gilmar. Ranking de percepção da corrupção. GZH.",
       "imagem": "dia-2/charge-corrupcao-dinheiro-publico.jpg",
       "texto": "Charge 'Ranking de percepção da corrupção': o mapa do Brasil, de cara fechada, ao lado de um homem de terno com um copo na mão, que diz: 'Parabéns! No que tange aos desvios de emendas, eu fiz a minha parte!'.",
+      "caca": { "enunciado": "Toque na fala que carrega a ironia da charge.", "alvos": [{ "x": 71, "y": 21 }, { "x": 85, "y": 62 }], "raio": 14, "dica": "Quem está comemorando?" },
       "perguntas": [
         {
           "enunciado": "Qual recurso é utilizado na fala do personagem para produzir a crítica?",
@@ -99,6 +103,7 @@
       "credito": "Brainly – Charge sobre meio ambiente.",
       "imagem": "dia-2/charge-poluicao-nas-cidades.jpg",
       "texto": "Charge: pessoas com cartazes 'Mais educação', 'Mais emprego' e 'Mais saúde', e uma árvore com o cartaz 'Menos poluição', em uma cidade cheia de fumaça e partículas de poluição.",
+      "caca": { "enunciado": "Toque no cartaz que destoa dos demais e dá a pista da crítica.", "alvos": [{ "x": 79, "y": 26 }], "raio": 12, "dica": "Veja quem segura o último cartaz." },
       "perguntas": [
         {
           "enunciado": "Qual recurso é utilizado na charge para chamar a atenção para o problema da poluição?",
@@ -121,6 +126,7 @@
       "credito": "GALVÃO, Jean. Amazônia. Folha de S.Paulo, 28 jun. 2003.",
       "imagem": "dia-2/charge-destruicao-florestas.jpg",
       "texto": "Charge 'Amazônia': à esquerda, perguntas e respostas ('Onde os pássaros moram?' 'Nos rios!'; 'Onde as árvores moram?' 'Nos rios!'); à direita, toras de madeira cortadas formam uma estrada que leva a uma pequena escola, de onde se diz 'Muito bem, classe!'.",
+      "caca": { "enunciado": "Toque na parte da charge que contradiz as respostas dos alunos.", "alvos": [{ "x": 55, "y": 52 }], "raio": 20, "dica": "O que forma o caminho no meio da imagem?" },
       "perguntas": [
         {
           "enunciado": "Qual recurso é utilizado para construir a crítica na charge?",
@@ -143,6 +149,7 @@
       "credito": "Museu de Memes – Nazaré Confusa.",
       "imagem": "dia-2/meme-nazare-confusa.jpg",
       "texto": "Meme: quatro imagens de uma mulher de expressão confusa sobre fórmulas matemáticas, com o texto 'Eu tentando lembrar qual foi a besteira que fiz depois de ouvir a minha mãe gritar o meu nome'.",
+      "caca": { "enunciado": "Toque nas fórmulas que reforçam o humor da imagem.", "alvos": [{ "x": 64, "y": 48 }], "raio": 18, "dica": "Procure o que aparece atrás dos rostos." },
       "perguntas": [
         {
           "enunciado": "Qual recurso é utilizado pela imagem de Nazaré acompanhada de fórmulas matemáticas?",
@@ -165,6 +172,7 @@
       "credito": "R7 – Chico Buarque faz sucesso com memes virais.",
       "imagem": "dia-2/meme-chico-buarque-fome.jpg",
       "texto": "Meme com duas fotos de um jovem: na primeira, sorrindo, com a legenda 'escovei os dentes'; na segunda, sério, com a legenda 'deu fome de novo'.",
+      "caca": { "enunciado": "Toque na expressão que revela o contraste do meme.", "alvos": [{ "x": 76, "y": 45 }, { "x": 81, "y": 82 }], "raio": 16, "dica": "Compare os dois rostos." },
       "perguntas": [
         {
           "enunciado": "Qual recurso é utilizado para produzir humor na imagem?",
@@ -187,6 +195,7 @@
       "credito": "Pinterest – Memes educativos.",
       "imagem": "dia-2/meme-drake-procrastinacao.jpg",
       "texto": "Meme em quatro partes: um homem de jaqueta laranja recusa 'Fazer o trabalho com antecedência' e aprova 'Fazer o trabalho um dia antes da data de entrega para ter emoção'.",
+      "caca": { "enunciado": "Toque na opção que o personagem aprova.", "alvos": [{ "x": 76, "y": 69 }, { "x": 25, "y": 77 }], "raio": 18, "dica": "Veja para qual das opções ele faz sinal de aprovação." },
       "perguntas": [
         {
           "enunciado": "Qual recurso é utilizado para produzir humor no meme?",
@@ -209,6 +218,7 @@
       "credito": "Estratégia Concursos – Passos de Gigante.",
       "imagem": "dia-2/meme-fases-do-estudo.jpg",
       "texto": "Meme 'Fases do Estudo' com cinco quadros de rostos desenhados: Negação, Raiva, Negociação, Depressão e Aceitação, cada um com uma frase sobre estudar para a prova.",
+      "caca": { "enunciado": "Toque na fase em que o estudante mais exagera a própria lógica.", "alvos": [{ "x": 22, "y": 61 }], "raio": 16, "dica": "Procure a conta impossível." },
       "perguntas": [
         {
           "enunciado": "Qual recurso é utilizado para representar as diferentes reações do estudante diante dos estudos?",
@@ -231,6 +241,7 @@
       "credito": "T&M Uniformes – Meme sobre provas.",
       "imagem": "dia-2/meme-mr-bean-prova.jpg",
       "texto": "Meme em três partes: 'Uma semana antes da prova', um homem relaxa na praia; 'Na madrugada do dia da prova', ele mantém os olhos abertos com palitos; 'Na hora da prova!', ele cobre o rosto, desesperado.",
+      "caca": { "enunciado": "Toque no detalhe que mais exagera o desespero.", "alvos": [{ "x": 39, "y": 48 }], "raio": 15, "dica": "Veja o rosto da cena do meio." },
       "perguntas": [
         {
           "enunciado": "Qual recurso é utilizado para criar humor na imagem?",
@@ -253,6 +264,7 @@
       "credito": "Canva – Criar memes.",
       "imagem": "dia-2/meme-gato-segundas-feiras.jpg",
       "texto": "Meme: um gato cinza de cara fechada, com o texto 'Não odeio as segundas' no alto e 'As segundas que me odeiam' embaixo.",
+      "caca": { "enunciado": "Toque na frase que personifica as segundas-feiras.", "alvos": [{ "x": 50, "y": 92 }], "raio": 18, "dica": "É a frase que inverte quem odeia quem." },
       "perguntas": [
         {
           "enunciado": "Qual recurso é utilizado na frase 'Não odeio as segundas, as segundas que me odeiam'?",
@@ -275,15 +287,16 @@
       "credito": "INEP – ENADE 2024, questão 39.",
       "imagem": "dia-2/meme-professora-prova-lagrimas.jpg",
       "texto": "Meme: retrato de um professor de barba, com giz na mão, sob a pergunta 'Professor, o que vai cair na prova?'; a resposta, embaixo, é 'Lágrimas'.",
+      "caca": { "enunciado": "Toque na resposta que gera o humor.", "alvos": [{ "x": 50, "y": 90 }], "raio": 14, "dica": "Olhe a palavra escrita em letras grandes, embaixo." },
       "perguntas": [
         {
-          "enunciado": "Qual recurso contribui para o humor na resposta da professora?",
+          "enunciado": "Qual recurso contribui para o humor na resposta do professor?",
           "opcoes": ["Ironia e exagero", "Comparação", "Onomatopeia", "Personificação"],
           "correta": "Ironia e exagero",
           "explicacao": ""
         },
         {
-          "enunciado": "O que a professor quer transmitir com a resposta 'Suas lágrimas'?",
+          "enunciado": "O que o professor quer transmitir com a resposta 'Suas lágrimas'?",
           "opcoes": ["Que a prova será fácil.", "Que os estudantes não precisarão estudar.", "Que a prova será difícil.", "Que os estudantes deverão levar lenços para a avaliação."],
           "correta": "Que a prova será difícil.",
           "explicacao": ""
@@ -297,6 +310,7 @@
       "credito": "Memedroid – Trabalho escolar.",
       "imagem": "dia-2/meme-trabalho-ultima-hora.jpg",
       "texto": "Meme em quatro quadros com o mesmo rosto rindo: '30 dias para entregar o trabalho: tem muito tempo ainda!'; '15 dias: tem muito tempo ainda!'; '1 dia: amanhã eu faço!'; 'no dia da entrega: fêssora! pode trazer amanhã?'.",
+      "caca": { "enunciado": "Toque no quadro que revela a consequência de adiar o trabalho.", "alvos": [{ "x": 76, "y": 76 }], "raio": 22, "dica": "Observe o último quadro." },
       "perguntas": [
         {
           "enunciado": "Qual recurso é utilizado para produzir humor na sequência de situações?",
@@ -319,6 +333,7 @@
       "credito": "",
       "imagem": "dia-2/meme-fusca.jpg",
       "texto": "Meme: a pergunta 'O que você quer ser quando crescer?' ao lado de um mapa do estado de Sergipe, sobre duas fotos de um fusca azul.",
+      "caca": { "enunciado": "Toque na imagem que forma o trocadilho junto com o fusca.", "alvos": [{ "x": 73, "y": 25 }], "raio": 14, "dica": "Procure o que não é um carro." },
       "perguntas": [
         {
           "enunciado": "Qual recurso é utilizado para construir o humor do meme?",
@@ -341,6 +356,7 @@
       "credito": "",
       "imagem": "dia-2/meme-enem.jpg",
       "texto": "Meme: um personagem de desenho de cabelo laranja, com olhar desconfiado, e o texto 'A pessoa vai fazer ENEM, ENEM estuda!'.",
+      "caca": { "enunciado": "Toque na parte do texto em que está o trocadilho.", "alvos": [{ "x": 50, "y": 92 }], "raio": 18, "dica": "Leia a frase de baixo em voz alta." },
       "perguntas": [
         {
           "enunciado": "Qual recurso é utilizado para construir o humor do meme?",
@@ -363,6 +379,7 @@
       "credito": "",
       "imagem": "dia-2/meme-dinossauro.jpg",
       "texto": "Meme em dois quadros: um dinossauro persegue crianças, com a legenda 'Vamos comer crianças.'; depois, o dinossauro à mesa com as crianças, com 'Vamos comer, crianças.' e 'A vírgula salva vidas'.",
+      "caca": { "enunciado": "Toque no sinal que muda completamente o sentido da frase.", "alvos": [{ "x": 57, "y": 56 }], "raio": 12, "dica": "Compare as duas frases: o que foi acrescentado?" },
       "perguntas": [
         {
           "enunciado": "Qual recurso é utilizado para construir o humor do meme?",
