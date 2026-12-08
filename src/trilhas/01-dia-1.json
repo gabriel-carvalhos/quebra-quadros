@@ -20,6 +20,12 @@
           "opcoes": ["Ironia", "Quebra de Expectativa", "Crítica social", "Exagero (hipérbole)"],
           "correta": "Quebra de Expectativa",
           "explicacao": "A fala final faz um trocadilho com a palavra 'arrumar', gerando quebra de expectativa."
+        },
+        {
+          "enunciado": "Na tirinha, o efeito de humor é construído principalmente pela exploração de um recurso linguístico na fala de Armandinho. Esse recurso consiste na:",
+          "opcoes": ["polissemia do verbo 'arrumar', usado inicialmente com sentido de 'organizar' e, depois, com sentido de 'inventar'.", "repetição exagerada da palavra 'não' para demonstrar que o menino sempre obedece às ordens.", "ironia da mãe ao elogiar a organização dos brinquedos e do quarto do filho.", "comparação explícita entre as tarefas domésticas e as obrigações escolares da criança."],
+          "correta": "polissemia do verbo 'arrumar', usado inicialmente com sentido de 'organizar' e, depois, com sentido de 'inventar'.",
+          "explicacao": ""
         }
       ]
     },
@@ -65,6 +71,12 @@
           "opcoes": ["Ironia", "Quebra de Expectativa", "Crítica social", "Exagero (hipérbole)"],
           "correta": "Ironia",
           "explicacao": ""
+        },
+        {
+          "enunciado": "Na tirinha, diante do questionamento de Manolito sobre ouvir músicas em inglês sem compreender a letra, Mafalda utiliza como estratégia de argumentação:",
+          "opcoes": ["uma comprovação científica sobre a importância da língua inglesa na infância.", "uma analogia bem-humorada para mostrar que o afeto e a apreciação não dependem de compreensão verbal.", "uma crítica direta ao desinteresse do amigo pela cultura musical estrangeira.", "uma explicação literal sobre o significado da canção dos Beatles tocada no rádio."],
+          "correta": "uma analogia bem-humorada para mostrar que o afeto e a apreciação não dependem de compreensão verbal.",
+          "explicacao": ""
         }
       ]
     },
@@ -83,6 +95,12 @@
           "enunciado": "Qual recurso é usado nesta tirinha?",
           "opcoes": ["Hipérbole", "Crítica Social", "Ironia", "Quebra de Expectativa"],
           "correta": "Quebra de Expectativa",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "Na tirinha, o desfecho apresentado pelo Anjo da Guarda gera humor e transmite uma lição ao sugerir que:",
+          "opcoes": ["as orações são suficientes para garantir um bom desempenho escolar, mesmo sem dedicação.", "os alunos devem evitar provas difíceis sempre que não tiverem tempo para revisar a matéria.", "a fé não substitui o esforço pessoal e a responsabilidade de cada um diante de suas obrigações.", "o Anjo da Guarda não tem o poder de ajudar crianças que moram na zona rural."],
+          "correta": "a fé não substitui o esforço pessoal e a responsabilidade de cada um diante de suas obrigações.",
           "explicacao": ""
         }
       ]
@@ -254,6 +272,12 @@
           "enunciado": "Qual recurso é usado nesta tirinha?",
           "opcoes": ["Ironia", "Quebra de Expectativa", "Crítica social", "Exagero (hipérbole)"],
           "correta": "Ironia",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "Na tirinha, o desfecho da conversa entre Lenôra e Torino produz um efeito de humor e crítica ao evidenciar:",
+          "opcoes": ["a superioridade tecnológica das redes sociais em relação aos livros impressos.", "a contradição de Torino, que afirma detestar leitura, mas passa o dia lendo e comentando textos longos na internet.", "a falta de interesse de Lenôra pelas novidades e debates que acontecem no meio digital.", "a dificuldade de Torino em compreender as mensagens publicadas por outras pessoas no celular."],
+          "correta": "a contradição de Torino, que afirma detestar leitura, mas passa o dia lendo e comentando textos longos na internet.",
           "explicacao": ""
         }
       ]
