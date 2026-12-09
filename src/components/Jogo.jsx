@@ -1,26 +1,47 @@
 import { useMemo, useState } from "react";
 import { TIPOS } from "../lib/tipos";
 import { urlImagem } from "../lib/imagens";
+import { embaralhar } from "../lib/embaralhar";
 import { PLACAR_INICIAL, pontuar } from "../lib/pontos";
 import EtapaOrdem from "./EtapaOrdem";
 import EtapaCaca from "./EtapaCaca";
 import EtapaPergunta from "./EtapaPergunta";
+import EtapaObra from "./EtapaObra";
+import EtapaFrase from "./EtapaFrase";
 import TelaParabens from "./TelaParabens";
 import TelaFim from "./TelaFim";
 import Placar from "./Placar";
 
-// etapas: "ordem" (só tirinhas) | "caca" (charge/meme com o campo "caca") | "perguntas" | "parabens" | "fim"
-const etapaInicial = (item) => {
+// Etapas de uma trilha comum:  "ordem" (só tirinhas) | "caca" (charge/meme com "caca") | "perguntas" | "parabens" | "fim"
+// Etapas de uma trilha "completar" (dia 3):  "obra" | "frase" | "parabens" | "fim"
+const etapaInicial = (item, sorteio) => {
+  if (sorteio) return "obra";
   if (item.quadros.length > 1) return "ordem";
   return item.caca && urlImagem(item.quadros[0].imagem) ? "caca" : "perguntas";
 };
 
-export default function Jogo({ trilha, aoSair }) {
-  const { itens } = trilha;
+/** Trilha "completar": sorteia a ordem das obras (e, se houver "quantidade", quantas entram). */
+const sortear = (trilha) => embaralhar(trilha.itens).slice(0, trilha.quantidade ?? undefined);
+
+export default function Jogo(props) {
+  if (!props.trilha.itens.length) {
+    return (
+      <>
+        <button onClick={props.aoSair} className="min-h-11 cursor-pointer text-sm underline opacity-70">← Trilhas</button>
+        <p className="mt-6 text-center opacity-70">Esta trilha ainda não tem obras disponíveis.</p>
+      </>
+    );
+  }
+  return <JogoDaTrilha {...props} />;
+}
+
+function JogoDaTrilha({ trilha, aoSair }) {
+  const sorteio = trilha.modo === "completar";
+  const [itens, setItens] = useState(() => (sorteio ? sortear(trilha) : trilha.itens));
   const total = itens.length;
   const [indice, setIndice] = useState(0);
   const [rodada, setRodada] = useState(0); // força reiniciar as etapas ao trocar de item
-  const [etapa, setEtapa] = useState(() => etapaInicial(itens[0]));
+  const [etapa, setEtapa] = useState(() => etapaInicial(itens[0], sorteio));
   const [placar, setPlacar] = useState(PLACAR_INICIAL);
 
   const item = itens[indice];
@@ -40,13 +61,15 @@ export default function Jogo({ trilha, aoSair }) {
     if (ehUltimo) return setEtapa("fim");
     setIndice(indice + 1);
     setRodada((r) => r + 1);
-    setEtapa(etapaInicial(itens[indice + 1]));
+    setEtapa(etapaInicial(itens[indice + 1], sorteio));
   };
 
   const reiniciar = () => {
+    const novos = sorteio ? sortear(trilha) : itens; // no dia 3, uma nova ordem aleatória
+    setItens(novos);
     setIndice(0);
     setRodada((r) => r + 1);
-    setEtapa(etapaInicial(itens[0]));
+    setEtapa(etapaInicial(novos[0], sorteio));
     setPlacar(PLACAR_INICIAL);
   };
 
@@ -72,6 +95,10 @@ export default function Jogo({ trilha, aoSair }) {
       )}
       {etapa === "perguntas" && (
         <EtapaPergunta key={rodada} quadros={quadros} perguntas={item.perguntas} registrar={registrar} aoProxima={() => setEtapa("parabens")} />
+      )}
+      {etapa === "obra" && <EtapaObra key={rodada} quadros={quadros} aoContinuar={() => setEtapa("frase")} />}
+      {etapa === "frase" && (
+        <EtapaFrase key={rodada} quadros={quadros} frase={item.frase} registrar={registrar} aoConcluir={() => setEtapa("parabens")} />
       )}
       {etapa === "parabens" && <TelaParabens titulo={item.titulo} tipo={tipo} ultimo={ehUltimo} aoContinuar={avancar} />}
       {etapa === "fim" && <TelaFim trilha={trilha} placar={placar} aoReiniciar={reiniciar} aoEscolherTrilha={aoSair} />}

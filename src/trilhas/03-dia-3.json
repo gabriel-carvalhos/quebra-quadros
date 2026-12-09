@@ -1,0 +1,494 @@
+{
+  "id": "dia-3",
+  "titulo": "Dia 3",
+  "descricao": "Complete as frases que interpretam as obras dos dias anteriores, em ordem aleatória!",
+  "emoji": "3️⃣",
+  "modo": "completar",
+  "origem": [
+    "dia-1",
+    "dia-2"
+  ],
+  "frases": {
+    "arrumando-desculpas": {
+      "texto": "O humor surge da ___ do verbo 'arrumar', que passa do sentido de 'organizar' para o de ___ desculpas, produzindo uma ___.",
+      "lacunas": [
+        "polissemia",
+        "inventar",
+        "quebra de expectativa"
+      ],
+      "extras": [
+        "repetição",
+        "crítica social"
+      ]
+    },
+    "dona-anesia": {
+      "texto": "Dona Anésia responde à crítica da amiga usando ___, o mesmo recurso que a amiga apontou, e isso produz o efeito de ___.",
+      "lacunas": [
+        "ironia",
+        "humor"
+      ],
+      "extras": [
+        "exagero",
+        "tristeza"
+      ]
+    },
+    "beatles": {
+      "texto": "Diante do questionamento de Manolito, Mafalda usa uma ___ bem-humorada para mostrar que o afeto e a apreciação não dependem de ___ verbal.",
+      "lacunas": [
+        "analogia",
+        "compreensão"
+      ],
+      "extras": [
+        "comprovação científica",
+        "tradução"
+      ]
+    },
+    "chico-bento": {
+      "texto": "No desfecho, a fala do Anjo da Guarda gera ___ e ensina que a ___ não substitui o ___ pessoal.",
+      "lacunas": [
+        "humor",
+        "fé",
+        "esforço"
+      ],
+      "extras": [
+        "sorte",
+        "talento"
+      ]
+    },
+    "clima": {
+      "texto": "A subida da água ___ o discurso do personagem que nega as mudanças climáticas e faz uma ___ a quem ignora os problemas ___.",
+      "lacunas": [
+        "contradiz",
+        "crítica",
+        "ambientais"
+      ],
+      "extras": [
+        "confirma",
+        "econômicos"
+      ]
+    },
+    "direitos-humanos": {
+      "texto": "O personagem usa uma ___ para expor a ___ de um ser humano que age contra os direitos humanos.",
+      "lacunas": [
+        "analogia",
+        "incoerência"
+      ],
+      "extras": [
+        "onomatopeia",
+        "coerência"
+      ]
+    },
+    "dizendo-nao": {
+      "texto": "O humor surge da ___ entre o conselho dado por um personagem e a sua própria ___ ao ser contrariado.",
+      "lacunas": [
+        "incoerência",
+        "reação"
+      ],
+      "extras": [
+        "semelhança",
+        "comemoração"
+      ]
+    },
+    "ferias": {
+      "texto": "O humor surge da ___ no último quadrinho, que revela que as aventuras contadas aconteceram dentro de um ___.",
+      "lacunas": [
+        "quebra de expectativa",
+        "videogame"
+      ],
+      "extras": [
+        "exagero",
+        "campo de futebol"
+      ]
+    },
+    "mafalda-praia": {
+      "texto": "Mafalda trata o mar como se ele a obedecesse, o que é uma ___, e a onda seguinte a derruba, gerando ___.",
+      "lacunas": [
+        "personificação",
+        "quebra de expectativa"
+      ],
+      "extras": [
+        "comparação",
+        "ironia"
+      ]
+    },
+    "pedrinho": {
+      "texto": "A tirinha critica o uso excessivo de ___, que trocou as brincadeiras ao ar livre pelo ___; a fala final, 'Maldito Papai Noel', traz uma ___ amarga.",
+      "lacunas": [
+        "telas",
+        "sedentarismo",
+        "ironia"
+      ],
+      "extras": [
+        "livros",
+        "esporte"
+      ]
+    },
+    "peixe": {
+      "texto": "A capivara usa 'apelativo' no sentido de algo ___, mas o jacaré entende o termo como algo ___, o que gera quebra de expectativa e humor.",
+      "lacunas": [
+        "comovente",
+        "sensual"
+      ],
+      "extras": [
+        "engraçado",
+        "científico"
+      ]
+    },
+    "vacas": {
+      "texto": "A tirinha revela a ___ de Torino, que diz detestar ___, mas passa o dia lendo e comentando textos longos na ___.",
+      "lacunas": [
+        "contradição",
+        "leitura",
+        "internet"
+      ],
+      "extras": [
+        "coerência",
+        "escola"
+      ]
+    },
+    "mafalda-consumismo": {
+      "texto": "Com ___, Mafalda critica o fato de as pessoas poderem ser influenciadas pela ___ e pelo conteúdo que consomem na televisão.",
+      "lacunas": [
+        "ironia",
+        "publicidade"
+      ],
+      "extras": [
+        "onomatopeia",
+        "escola"
+      ]
+    },
+    "mafalda-desigualdade": {
+      "texto": "A ___ da tirinha mostra que muitas pessoas reconhecem os problemas sociais, mas não demonstram ___ para solucioná-los.",
+      "lacunas": [
+        "ironia",
+        "disposição"
+      ],
+      "extras": [
+        "hipérbole",
+        "dinheiro"
+      ]
+    },
+    "mafalda-televisao-e-cultura": {
+      "texto": "O humor surge quando Mafalda interpreta ___ uma expressão que tem sentido ___.",
+      "lacunas": [
+        "literalmente",
+        "figurado"
+      ],
+      "extras": [
+        "ironicamente",
+        "científico"
+      ]
+    },
+    "armandinho-meio-ambiente": {
+      "texto": "Na resposta de Armandinho, a ___ reforça que a preservação ambiental é responsabilidade de ___.",
+      "lacunas": [
+        "ironia",
+        "todos"
+      ],
+      "extras": [
+        "onomatopeia",
+        "somente os adultos"
+      ]
+    },
+    "armandinho-futuro-meio-ambiente": {
+      "texto": "A tirinha usa ___ para alertar sobre a responsabilidade das gerações ___ em preservar o meio ambiente para o futuro.",
+      "lacunas": [
+        "ironia",
+        "atuais"
+      ],
+      "extras": [
+        "rima",
+        "antigas"
+      ]
+    },
+    "calvin-sentido-da-vida": {
+      "texto": "O humor da fala de Calvin está em usar uma questão ___ para evitar ou ___ uma responsabilidade.",
+      "lacunas": [
+        "filosófica",
+        "adiar"
+      ],
+      "extras": [
+        "científica",
+        "cumprir"
+      ]
+    },
+    "calvin-brincadeira-com-palavras": {
+      "texto": "O ___ gera humor porque as palavras têm ___ ou sons que permitem uma interpretação inesperada.",
+      "lacunas": [
+        "trocadilho",
+        "significados"
+      ],
+      "extras": [
+        "exagero",
+        "tamanhos"
+      ]
+    },
+    "chico-bento-preconceito-linguistico": {
+      "texto": "A tirinha faz uma ___ ao ___ contra pessoas que utilizam diferentes ___ da língua portuguesa.",
+      "lacunas": [
+        "crítica social",
+        "preconceito",
+        "variedades"
+      ],
+      "extras": [
+        "homenagem",
+        "idiomas"
+      ]
+    },
+    "recruta-zero-esconderijo": {
+      "texto": "O humor surge de uma ___ no desfecho: a solução dos personagens é ___ daquela que o leitor esperava.",
+      "lacunas": [
+        "quebra de expectativa",
+        "diferente"
+      ],
+      "extras": [
+        "comparação",
+        "parecida"
+      ]
+    },
+    "snoopy-esta-ocupado": {
+      "texto": "Snoopy considera uma atividade simples, como ___, uma ocupação que justifica não fazer outra coisa, o que cria ___.",
+      "lacunas": [
+        "dormir",
+        "ironia"
+      ],
+      "extras": [
+        "estudar",
+        "onomatopeia"
+      ]
+    },
+    "hagar-comida-anonima": {
+      "texto": "O desfecho provoca humor por uma ___: a resposta do personagem traz uma ___ que o leitor não esperava.",
+      "lacunas": [
+        "quebra de expectativa",
+        "explicação"
+      ],
+      "extras": [
+        "comparação",
+        "pergunta"
+      ]
+    },
+    "laerte-ricos-e-pobres": {
+      "texto": "A ___ critica uma ___ de valores em uma situação que deveria combater a desigualdade social.",
+      "lacunas": [
+        "ironia",
+        "inversão"
+      ],
+      "extras": [
+        "hipérbole",
+        "manutenção"
+      ]
+    },
+    "charge-destruicao-amazonia": {
+      "texto": "A charge usa ___ visual para criticar o aumento das ___ e do desmatamento e suas consequências para a natureza.",
+      "lacunas": [
+        "simbolismo",
+        "queimadas"
+      ],
+      "extras": [
+        "onomatopeia",
+        "plantações"
+      ]
+    },
+    "charge-seres-humanos-racionais": {
+      "texto": "A fala do passarinho usa ___: a ___ ambiental contradiz a ideia de que os seres humanos são racionais.",
+      "lacunas": [
+        "ironia",
+        "destruição"
+      ],
+      "extras": [
+        "comparação",
+        "preservação"
+      ]
+    },
+    "charge-descaso-educacao-publica": {
+      "texto": "O ___ da pergunta 'O que mudou?' revela que a situação precária da escola mostra que o ___ com a educação continua o mesmo.",
+      "lacunas": [
+        "duplo sentido",
+        "descaso"
+      ],
+      "extras": [
+        "exagero",
+        "investimento"
+      ]
+    },
+    "charge-corrupcao-dinheiro-publico": {
+      "texto": "A ___ na fala do personagem critica políticos que tratam os desvios de dinheiro ___ como motivo de orgulho.",
+      "lacunas": [
+        "ironia",
+        "público"
+      ],
+      "extras": [
+        "hipérbole",
+        "pessoal"
+      ]
+    },
+    "charge-poluicao-nas-cidades": {
+      "texto": "O ___ entre as reivindicações da população e a situação ambiental mostra que, além das necessidades sociais, o meio ambiente também precisa de ___.",
+      "lacunas": [
+        "contraste",
+        "atenção"
+      ],
+      "extras": [
+        "paralelo",
+        "propaganda"
+      ]
+    },
+    "charge-destruicao-florestas": {
+      "texto": "A charge usa ___ para mostrar a contradição entre a necessidade de ___ a natureza e as ações humanas que provocam o desmatamento.",
+      "lacunas": [
+        "ironia",
+        "preservar"
+      ],
+      "extras": [
+        "exagero",
+        "explorar"
+      ]
+    },
+    "meme-nazare-confusa": {
+      "texto": "As fórmulas matemáticas funcionam como uma ___ visual de uma pessoa completamente ___ diante de uma situação.",
+      "lacunas": [
+        "metáfora",
+        "confusa"
+      ],
+      "extras": [
+        "onomatopeia",
+        "animada"
+      ]
+    },
+    "meme-chico-buarque-fome": {
+      "texto": "O humor vem do ___ entre duas situações: as duas expressões mostram a mudança de ___ entre escovar os dentes e sentir fome de novo.",
+      "lacunas": [
+        "contraste",
+        "humor"
+      ],
+      "extras": [
+        "exagero",
+        "sono"
+      ]
+    },
+    "meme-drake-procrastinacao": {
+      "texto": "O meme usa uma ___ entre duas opções para representar o hábito de deixar os trabalhos para a ___ hora.",
+      "lacunas": [
+        "comparação",
+        "última"
+      ],
+      "extras": [
+        "onomatopeia",
+        "primeira"
+      ]
+    },
+    "meme-fases-do-estudo": {
+      "texto": "Com ___ e caricatura, o meme representa as diferentes reações de um estudante antes de uma ___.",
+      "lacunas": [
+        "exagero",
+        "prova"
+      ],
+      "extras": [
+        "ironia",
+        "viagem"
+      ]
+    },
+    "meme-mr-bean-prova": {
+      "texto": "O meme usa ___ para representar a diferença de ___ do estudante em momentos diferentes da preparação para uma avaliação.",
+      "lacunas": [
+        "exagero",
+        "humor"
+      ],
+      "extras": [
+        "eufemismo",
+        "horário"
+      ]
+    },
+    "meme-gato-segundas-feiras": {
+      "texto": "A ___ das segundas-feiras, que 'odeiam' o gato, brinca com a sensação de que as segundas são ___.",
+      "lacunas": [
+        "personificação",
+        "desagradáveis"
+      ],
+      "extras": [
+        "comparação",
+        "divertidas"
+      ]
+    },
+    "meme-professora-prova-lagrimas": {
+      "texto": "A resposta 'Lágrimas' usa ___ e exagero para transmitir que a prova será ___.",
+      "lacunas": [
+        "ironia",
+        "difícil"
+      ],
+      "extras": [
+        "onomatopeia",
+        "fácil"
+      ]
+    },
+    "meme-trabalho-ultima-hora": {
+      "texto": "A ___ e o exagero das falas criticam o hábito de ___ as tarefas até que o prazo esteja acabando.",
+      "lacunas": [
+        "repetição",
+        "adiar"
+      ],
+      "extras": [
+        "comparação",
+        "antecipar"
+      ]
+    },
+    "meme-fusca": {
+      "texto": "O humor vem de um ___, um jogo de palavras baseado na semelhança ___ entre o nome do veículo e uma unidade federativa do Brasil.",
+      "lacunas": [
+        "trocadilho",
+        "sonora"
+      ],
+      "extras": [
+        "hipérbole",
+        "visual"
+      ]
+    },
+    "meme-enem": {
+      "texto": "O ___ baseia-se na semelhança ___ entre a ___ 'ENEM' e a locução 'e nem'.",
+      "lacunas": [
+        "trocadilho",
+        "sonora",
+        "sigla"
+      ],
+      "extras": [
+        "eufemismo",
+        "visual"
+      ]
+    },
+    "meme-dinossauro": {
+      "texto": "A ___ muda o sentido da frase: a vírgula separa o ___ e mostra que o dinossauro está convidando as crianças para a refeição.",
+      "lacunas": [
+        "pontuação",
+        "vocativo"
+      ],
+      "extras": [
+        "rima",
+        "verbo"
+      ]
+    },
+    "o-que-quer-ser-quando-crescer": {
+      "texto": "O humor nasce da associação de ___ e de um ___ de palavras que constrói uma resposta inesperada e humorística.",
+      "lacunas": [
+        "imagens",
+        "jogo"
+      ],
+      "extras": [
+        "onomatopeias",
+        "pausa"
+      ]
+    },
+    "instagram": {
+      "texto": "A tirinha critica o Instagram como um ambiente que alimenta a ___ e a comparação social ___, gerando ___.",
+      "lacunas": [
+        "vaidade",
+        "negativa",
+        "frustração"
+      ],
+      "extras": [
+        "humildade",
+        "positiva"
+      ]
+    }
+  }
+}

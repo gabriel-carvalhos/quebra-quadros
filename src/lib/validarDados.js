@@ -11,6 +11,8 @@ export function validarDados(trilhas) {
     if (!trilha.id) console.warn(`${nome}: falta o campo "id".`);
     if (ids.has(trilha.id)) console.warn(`${nome}: "id" repetido entre trilhas.`);
     ids.add(trilha.id);
+
+    if (trilha.modo === "completar") return validarSorteio(trilha, nome);
     if (!trilha.itens.length) console.warn(`${nome}: precisa de pelo menos 1 item.`);
 
     trilha.itens.forEach((item) => {
@@ -35,5 +37,27 @@ export function validarDados(trilhas) {
         if (!p.opcoes?.includes(p.correta)) console.warn(`${ctx}, pergunta ${i + 1}: "correta" deve ser igual a uma das opções.`);
       });
     });
+  });
+}
+
+/** Trilha "completar" (dia 3): as obras já são validadas nas trilhas de origem; aqui só as frases. */
+function validarSorteio(trilha, nome) {
+  if (!trilha.itens.length) console.warn(`${nome}: nenhuma obra com frase encontrada (confira "origem" e "frases").`);
+  if (trilha.semFrase.length) {
+    console.warn(`${nome}: ${trilha.semFrase.length} obra(s) sem frase em "frases" (não entram no sorteio): ${trilha.semFrase.join(", ")}`);
+  }
+  const existentes = new Set([...trilha.itens.map((i) => i.id), ...trilha.semFrase]);
+  Object.keys(trilha.frases ?? {}).forEach((id) => {
+    if (!existentes.has(id)) console.warn(`${nome}: "frases" tem o id "${id}", que não existe nas trilhas de origem.`);
+  });
+
+  trilha.itens.forEach(({ id, frase }) => {
+    const ctx = `${nome} frase "${id}"`;
+    const lacunasNoTexto = frase.texto.split("___").length - 1;
+    if (lacunasNoTexto === 0 || lacunasNoTexto !== frase.lacunas?.length) {
+      console.warn(`${ctx}: o texto tem ${lacunasNoTexto} lacuna(s) '___', mas "lacunas" tem ${frase.lacunas?.length ?? 0} trecho(s).`);
+    }
+    const trechos = [...(frase.lacunas ?? []), ...(frase.extras ?? [])];
+    if (new Set(trechos).size !== trechos.length) console.warn(`${ctx}: há trechos repetidos entre "lacunas" e "extras".`);
   });
 }

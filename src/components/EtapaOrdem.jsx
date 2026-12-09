@@ -31,7 +31,15 @@ export default function EtapaOrdem({ quadros, aoAcertar }) {
     });
   };
 
-  const [drag, iniciarDrag] = useArrastar(colocar, (id) => setSelecionado((s) => (s === id ? null : id)));
+  // Toque (sem arrastar): seleciona o quadro; se já havia um selecionado e o toque foi em um quadro
+  // que está em um espaço, os dois trocam de lugar.
+  const aoTocar = (id) => {
+    if (selecionado === null || selecionado === id) return setSelecionado(selecionado === id ? null : id);
+    const i = espacos.indexOf(id);
+    if (i >= 0) { colocar(selecionado, `slot-${i}`); setSelecionado(null); }
+    else setSelecionado(id);
+  };
+  const [drag, iniciarDrag] = useArrastar(colocar, aoTocar);
 
   const colocarSelecionado = (destino) => {
     if (selecionado === null) return;
@@ -52,6 +60,7 @@ export default function EtapaOrdem({ quadros, aoAcertar }) {
       arrastavel
       selecionado={selecionado === id}
       onPointerDown={(e) => iniciarDrag(e, id)}
+      onClick={(e) => e.stopPropagation()} // o toque no quadro não deve acionar o espaço/reserva por baixo
     />
   );
 

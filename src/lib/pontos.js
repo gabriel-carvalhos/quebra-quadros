@@ -2,6 +2,9 @@
 export const PONTOS_CACA = [30, 20, 10];
 export const PONTOS_PERGUNTA = [20, 10, 5];
 export const MAX_ERROS_CACA = 3;
+// Completar a frase (dia 3): 3 tentativas; 30, 20 ou 10 pontos conforme a tentativa em que acertar.
+export const PONTOS_FRASE = [30, 20, 10];
+export const MAX_TENTATIVAS_FRASE = 3;
 
 export const PLACAR_INICIAL = { pontos: 0, sequencia: 0, passos: 0, deCara: 0 };
 
