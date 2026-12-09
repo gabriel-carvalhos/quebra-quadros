@@ -1,0 +1,12 @@
+{
+  "id": "dia-4",
+  "titulo": "Dia 4",
+  "descricao": "Desafio final: obras sorteadas e todas as mecânicas misturadas: ordenar, apontar e completar frases!",
+  "emoji": "4️⃣",
+  "modo": "misto",
+  "origem": [
+    "dia-1",
+    "dia-2"
+  ],
+  "frasesDe": "dia-3"
+}

@@ -1,8 +1,11 @@
+// Nas trilhas sorteadas, "quantidade" limita quantas obras entram em cada partida.
+const quantos = (t) => Math.min(t.quantidade ?? t.itens.length, t.itens.length);
+
 /** Tela inicial: o jogador escolhe a trilha que quer seguir. */
 export default function TelaTrilhas({ trilhas, aoEscolher }) {
   return (
     <>
-      <h1 className="my-3 text-2xl font-bold">Quebra-Quadros</h1>
+      <h1 className="my-3 text-2xl font-bold">📖 Tirinhas</h1>
       <p className="opacity-80">Escolha uma trilha para começar.</p>
 
       {trilhas.length === 0 && <p className="mt-6 text-center opacity-70">Nenhuma trilha disponível ainda.</p>}
@@ -19,7 +22,7 @@ export default function TelaTrilhas({ trilhas, aoEscolher }) {
               <b className="block text-lg">{t.titulo}</b>
               {t.descricao && <span className="block text-sm opacity-70">{t.descricao}</span>}
               <small className="mt-1 block opacity-60">
-                {t.itens.length} {t.itens.length === 1 ? "item" : "itens"}
+                {quantos(t)} {quantos(t) === 1 ? "item" : "itens"}
               </small>
             </span>
           </button>

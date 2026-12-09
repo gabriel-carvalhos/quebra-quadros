@@ -2,8 +2,7 @@ import { estrelas } from "../lib/pontos";
 import Botao from "./Botao";
 
 /** Exibida quando acabam os itens da trilha, com a pontuação final. */
-export default function TelaFim({ trilha, placar, aoReiniciar, aoEscolherTrilha }) {
-  const total = trilha.itens.length;
+export default function TelaFim({ trilha, total, placar, aoReiniciar, aoEscolherTrilha }) {
   const n = estrelas(placar);
   return (
     <section className="mt-8 flex flex-col items-center rounded-2xl border border-slate-300 bg-white p-6 text-center dark:border-slate-700 dark:bg-slate-800">

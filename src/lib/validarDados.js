@@ -13,6 +13,7 @@ export function validarDados(trilhas) {
     ids.add(trilha.id);
 
     if (trilha.modo === "completar") return validarSorteio(trilha, nome);
+    if (trilha.modo === "misto") return validarMisto(trilha, nome, trilhas);
     if (!trilha.itens.length) console.warn(`${nome}: precisa de pelo menos 1 item.`);
 
     trilha.itens.forEach((item) => {
@@ -60,4 +61,19 @@ function validarSorteio(trilha, nome) {
     const trechos = [...(frase.lacunas ?? []), ...(frase.extras ?? [])];
     if (new Set(trechos).size !== trechos.length) console.warn(`${ctx}: há trechos repetidos entre "lacunas" e "extras".`);
   });
+}
+
+/** Trilha "misto" (dia 4): as obras e as frases já são validadas nas trilhas de origem; aqui só a configuração. */
+function validarMisto(trilha, nome, trilhas) {
+  if (!trilha.itens.length) console.warn(`${nome}: nenhuma obra encontrada (confira "origem").`);
+  (trilha.origem ?? []).forEach((id) => {
+    if (!trilhas.some((t) => t.id === id)) console.warn(`${nome}: "origem" cita a trilha "${id}", que não existe.`);
+  });
+  if (trilha.frasesDe && !trilhas.some((t) => t.id === trilha.frasesDe)) {
+    console.warn(`${nome}: "frasesDe" cita a trilha "${trilha.frasesDe}", que não existe.`);
+  }
+  if (!trilha.itens.some((i) => i.frase)) {
+    console.warn(`${nome}: nenhuma obra tem frase (confira "frasesDe"); a mecânica de completar frases não será sorteada.`);
+  }
+  if (trilha.quantidade !== undefined && !(trilha.quantidade > 0)) console.warn(`${nome}: "quantidade" deve ser um número maior que 0.`);
 }
