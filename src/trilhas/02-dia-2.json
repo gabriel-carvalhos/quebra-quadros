@@ -6,6 +6,60 @@
   "itens": [
     {
       "tipo": "charge",
+      "id": "charge-magali",
+      "titulo": "Magali",
+      "credito": "",
+      "imagem": "dia-2/charge-magali.jpg",
+      "texto": "",
+      "caca": { "enunciado": "Toque na fala que carrega o humor da charge.", "alvos": [{ "x": 83, "y": 19 }], "raio": 14, "dica": "Onde ocorre uma quebra de expectativa?" },
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso é utilizado para construir humor na charge?",
+          "opcoes": ["Trocadilho", "Quebra de expectativa", "Eufemismo", "Ironia"],
+          "correta": "Quebra de expectativa",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "Na tirinha, o efeito de humor é construído principalmente porque:",
+          "opcoes": [
+            "Mônica utiliza uma linguagem excessivamente formal, inadequada para uma conversa informal entre amigas.",
+            "Magali interpreta a pergunta de Mônica de forma literal, rompendo com o sentido figurado.",
+            "Magali demonstra uma total falta de vocabulário e não compreende o significado das palavras ditas por Mônica.",
+            "Há uma crítica social implícita sobre a falta de meios de transporte públicos para as crianças do bairro."],
+          "correta": "Magali interpreta a pergunta de Mônica de forma literal, rompendo com o sentido figurado.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "meme",
+      "id": "meme-mickey",
+      "titulo": "Mickey",
+      "credito": "",
+      "imagem": "dia-2/meme-mickey.jpg",
+      "texto": "",
+      "caca": { "enunciado": "Toque na expressão que revela o humor do meme.", "alvos": [{ "x": 20, "y": 88 }, { "x": 36, "y": 88 }, { "x": 53, "y": 88 }], "raio": 14, "dica": "Observe as mensagens do cliente" },
+      "perguntas": [
+        {
+          "enunciado": "Qual recurso é utilizado para construir o humor no meme?",
+          "opcoes": ["Trocadilho", "Hipérbole", "Comparação", "Quebra de expectativa"],
+          "correta": "Trocadilho",
+          "explicacao": ""
+        },
+        {
+          "enunciado": "Considerando a “print” da conversa, o humor da situação é construído principalmente por:",
+          "opcoes": [
+            "O formato do chuveiro remete a um personagem famoso, mas o defeito real está no vazamento de água pelo cano da parede.",
+            "A expressão assustada do personagem na ducha contrasta com a raiva do cliente ao relatar o problema técnico.",
+            "A saída de água ocorre diretamente pelos olhos da figura do Mickey, gerando uma associação visual com a ideia de 'queimar' os olhos ou chorar, reforçada pelo trocadilho sonoro com 'me queimando'.",
+            "O horário registrado nas mensagens demonstra que o instalador demorou muito tempo para responder, causando a irritação do cliente"],
+          "correta": "A saída de água ocorre diretamente pelos olhos da figura do Mickey, gerando uma associação visual com a ideia de 'queimar' os olhos ou chorar, reforçada pelo trocadilho sonoro com 'me queimando'.",
+          "explicacao": ""
+        }
+      ]
+    },
+    {
+      "tipo": "charge",
       "id": "charge-destruicao-amazonia",
       "titulo": "A destruição da Amazônia",
       "credito": "FRAGA, Gilmar. Amazônia. GZH.",
